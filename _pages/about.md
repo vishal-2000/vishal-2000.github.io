@@ -69,7 +69,7 @@ redirect_from:
 </div>
 
 <div class="jb-pubs">
-  <div class="jb-pub">
+  <div class="jb-pub jb-pub--highlight">
     <div class="jb-pub__media">
       <video autoplay loop muted playsinline preload="metadata" poster="{{ base_path }}/images/research/steel-teaser-poster.jpg">
         <source src="{{ base_path }}/images/research/steel-teaser.mp4" type="video/mp4">
