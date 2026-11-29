@@ -1,0 +1,33 @@
+{% include base_path %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ base_path }}/assets/css/barron.css">
+</head>
+<body>
+  <main class="jb-page">
+    {% unless page.url == "/" %}
+    <nav class="jb-crumb"><a href="{{ base_path }}/">{{ site.author.name }}</a></nav>
+    {% endunless %}
+
+    {% if page.collection == "publications" %}
+    <div class="jb-section">
+      <h2 class="jb-heading">{{ page.title }}</h2>
+      <p><em>{{ page.venue }}</em>, {{ page.date | date: "%Y" }}</p>
+      {{ content }}
+    </div>
+    {% else %}
+    {{ content }}
+    {% endif %}
+
+    <footer class="jb-footer">
+      Website design from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+    </footer>
+  </main>
+</body>
+</html>

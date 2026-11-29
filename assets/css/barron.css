@@ -1,0 +1,136 @@
+/* Jon Barron style (https://github.com/jonbarron/jonbarron.github.io) */
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+a { color: #1772d0; text-decoration: none; }
+a:hover, a:focus { color: #f09228; text-decoration: none; }
+
+p { margin: 0 0 14px; }
+
+.jb-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 16px 24px;
+  box-sizing: border-box;
+}
+
+.jb-crumb { padding: 0 20px 4px; }
+
+/* Header: bio on the left, round photo on the right */
+.jb-header {
+  display: flex;
+  align-items: center;
+  gap: 2%;
+  padding: 2.5% 20px;
+}
+.jb-header__text { flex: 0 0 63%; }
+.jb-header__photo { flex: 1 1 auto; }
+.jb-header__photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+
+.jb-name {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.jb-links { text-align: center; margin-top: 4px; }
+
+/* Section headings */
+.jb-section { padding: 20px 20px 0; }
+.jb-heading {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+/* Publication rows */
+.jb-pubs { padding-bottom: 8px; }
+.jb-pub {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 20px;
+}
+.jb-pub--highlight { background: #ffffd0; }
+.jb-pub__media { flex: 0 0 160px; width: 160px; }
+.jb-pub__media img,
+.jb-pub__media video {
+  display: block;
+  width: 160px;
+  height: auto;
+}
+.jb-pub__body { flex: 1 1 auto; min-width: 0; }
+.jb-pub__body p { margin: 8px 0 0; }
+
+.jb-papertitle { font-weight: 700; }
+.jb-pub__authors strong { font-weight: 700; }
+
+/* Education & experience: logos with a timeline underneath */
+.jb-affils {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 8px 0 4px;
+}
+.jb-affil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #000;
+  line-height: 1.35;
+}
+.jb-affil:hover, .jb-affil:focus { color: #000; }
+.jb-affil:hover .jb-affil__name { color: #f09228; }
+.jb-affil__logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+.jb-affil__logo img { max-height: 64px; max-width: 160px; width: auto; height: auto; }
+.jb-affil__name { color: #1772d0; }
+.jb-affil__dates { color: #666; font-size: 13px; margin-top: 2px; }
+
+.jb-goals { margin: -6px 0 14px; padding-left: 22px; }
+.jb-goals li { margin: 0 0 6px; }
+
+/* Small rows for books */
+.jb-list { margin: 0; padding: 0 0 0 18px; }
+.jb-list li { margin: 0 0 6px; }
+
+.jb-footer {
+  padding: 28px 20px 8px;
+  text-align: right;
+  font-size: small;
+}
+
+@media (max-width: 600px) {
+  .jb-header { flex-direction: column-reverse; padding: 10px 4px; gap: 16px; }
+  .jb-header__text { flex-basis: auto; }
+  .jb-header__photo { width: 60%; }
+  .jb-section { padding: 16px 4px 0; }
+  .jb-affils { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .jb-pub { flex-direction: column; align-items: flex-start; padding: 16px 4px; gap: 10px; }
+  .jb-pub__media, .jb-pub__media img, .jb-pub__media video { width: 100%; max-width: 320px; flex-basis: auto; }
+  .jb-footer { padding: 24px 4px 8px; }
+}
