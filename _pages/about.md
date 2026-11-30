@@ -18,7 +18,7 @@ redirect_from:
 
     <p>I'm an MS Robotics student at <a href="https://www.cmu.edu/">Carnegie Mellon</a>, in <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>'s lab, where I work on robot learning and physics engines.</p>
 
-    <p>Before that, I spent a few years doing research at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on motion planning with diffusion models, manipulation, and tabletop perception, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://scholar.google.com/citations?user=P2h0OVAAAAAJ">Arun&nbsp;Kumar&nbsp;Singh</a>, <a href="https://scholar.google.com/citations?user=GFnEEloAAAAJ">Makarand&nbsp;Tapaswi</a>, and <a href="https://scholar.google.com/citations?user=L5l5jqEAAAAJ">Vladimir&nbsp;Petrik</a>. I did my B.Tech in Computer Science at IIIT-H.</p>
+    <p>Before that, I spent a few years doing research at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on motion planning with diffusion models, manipulation, and tabletop perception, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://sites.google.com/view/akslab">Arun&nbsp;Kumar&nbsp;Singh</a>, <a href="https://makarandtapaswi.github.io/">Makarand&nbsp;Tapaswi</a>, and <a href="https://petrikvladimir.github.io/">Vladimir&nbsp;Petrik</a>. I did my B.Tech in Computer Science at IIIT-H.</p>
 
     <p class="jb-links">
       <a href="mailto:{{ author.email }}">Email</a> &nbsp;/&nbsp;
