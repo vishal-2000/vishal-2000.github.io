@@ -11,9 +11,12 @@
 </head>
 <body>
   <main class="jb-page">
-    {% unless page.url == "/" %}
-    <nav class="jb-crumb"><a href="{{ base_path }}/">{{ site.author.name }}</a></nav>
-    {% endunless %}
+    <nav class="jb-nav">
+      {% assign nav = "Home|/,Blog|/blog/,Reading|/reading/" | split: "," %}
+      {% for item in nav %}{% assign parts = item | split: "|" %}
+      <a href="{{ base_path }}{{ parts[1] }}"{% if page.url == parts[1] %} class="is-active" aria-current="page"{% endif %}>{{ parts[0] }}</a>{% unless forloop.last %}<span class="jb-nav__sep">/</span>{% endunless %}
+      {% endfor %}
+    </nav>
 
     {% if page.collection == "publications" %}
     <div class="jb-section">
