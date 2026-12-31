@@ -10,7 +10,7 @@ redirect_from:
 {% include base_path %}
 {% assign author = site.author %}
 {% assign hero_dir = '/images/profile/' | prepend: base_path %}
-{% capture hero_list %}{% assign hero_names = 'hero-2,hero-4' | split: ',' %}{% for n in hero_names %}{{ hero_dir }}{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+{% capture hero_list %}{% assign hero_names = 'hero-2' | split: ',' %}{% for n in hero_names %}{{ hero_dir }}{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
 
 <div class="jb-header">
   <div class="jb-header__text">
