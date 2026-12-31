@@ -16,7 +16,7 @@ redirect_from:
   <div class="jb-header__text">
     <p class="jb-name">{{ author.name }}</p>
 
-    <p>I'm an MS student in Robotics at <a href="https://www.cmu.edu/">Carnegie Mellon University</a>, advised by <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>. I'm broadly interested in understanding and scaling intelligence (robots) and physics engines.</p>
+    <p>I'm an MS student in Robotics at <a href="https://www.cmu.edu/">Carnegie Mellon University</a>, advised by <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>. I'm interested in scaling robot intelligence through interaction, and in building the physics engines that make this possible.</p>
 
     <p>Before CMU, I spent two years as a research assistant at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on physics engines, RL, and diffusion models, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://makarandtapaswi.github.io/">Makarand&nbsp;Tapaswi</a>, <a href="https://petrikvladimir.github.io/">Vladimir&nbsp;Petrik</a>, and <a href="https://sites.google.com/view/akslab">Arun&nbsp;Kumar&nbsp;Singh</a>. I did my B.Tech in Computer Science, with Honors in Robotics, at IIIT Hyderabad.</p>
 
@@ -44,7 +44,9 @@ redirect_from:
   <p class="jb-story__title">How I got here? &nbsp;|&nbsp; What next?</p>
   <p>I started out developing robot learning algorithms at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a>. To teach a robot to do a wide range of tasks, I needed to simulate how everyday objects behave, right down to how a shirt folds in a robot&rsquo;s hands. That led me to work on physics engines and eventually to help build <a href="https://skild.ai/blogs/steel">Steel</a> at <a href="https://www.skild.ai/">Skild AI</a>, in collaboration with NVIDIA.</p>
 
-  <p>Having spent the last couple of years scaling simulation (with a fair bit of robot learning on the side), I&rsquo;m now bringing the two together to explore how far we can scale intelligence through interaction and deploy it in the real world. Along the way, I&rsquo;ve become increasingly interested in how we train large models. I find that larger models can be remarkably capable at robotics tasks, provided we train them the right way, with the right data. Figuring out what exactly that entails is a work in progress.</p>
+  <p>Having spent the last couple of years scaling simulation (with a fair bit of robot learning on the side), I&rsquo;m now bringing the two together to explore how far we can scale intelligence. Some of my recent experiments training Qwen-sized models on robot data have made me increasingly optimistic about how close we are to robots delivering real economic value.</p>
+
+  <p>What I&rsquo;d like to understand now is how much of that intelligence can be acquired in simulation. Can we pre-train sufficiently large models through simulated interaction and deploy them almost zero-shot in the real world? If so, what should we simulate, at what scale, and how should we train on it?</p>
 </div>
 
 <div class="jb-section">
