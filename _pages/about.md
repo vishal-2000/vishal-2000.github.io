@@ -61,6 +61,8 @@ redirect_from:
     <li><span class="jb-news__date">Aug 2023</span><span>Disentangling Planning and Control for Non-prehensile Tabletop Manipulation published at IEEE CASE 2023.</span></li>
     <li><span class="jb-news__date">May 2023</span><span>Graduated from IIIT Hyderabad with a B.Tech (Honors in Robotics), and received the <span class="jb-award">Dean's Research List</span> award.</span></li>
     <li><span class="jb-news__date">May 2022</span><span>Our team won <span class="jb-award">3rd place in OCRTOC 2022</span>, the robotics challenge at IEEE ICRA 2022, and USD 1,000 in prize money.</span></li>
+    <li><span class="jb-news__date">May 2019</span><span>Secured <span class="jb-award">All India Rank 930 in JEE Advanced 2019</span>, among the top 0.5% of 186,000 qualified candidates.</span></li>
+    <li><span class="jb-news__date">Apr 2019</span><span>Secured <span class="jb-award">All India Rank 751 in JEE Main 2019</span>, among the top 0.07% of over 1 million candidates.</span></li>
   </ul>
 </div>
 
