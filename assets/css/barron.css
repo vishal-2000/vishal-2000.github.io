@@ -149,3 +149,8 @@ p { margin: 0 0 14px; }
   .jb-pubs__key { padding: 0 4px 4px; text-align: left; }
   .jb-news li { gap: 10px; }
 }
+
+/* Bio: research-story paragraphs */
+.jb-story { background: #f5f9fd; border-left: 2px solid #f2b880; padding: 10px 16px 2px; margin: 4px 0 1em; }
+.jb-story p { margin: 0 0 0.8em; }
+.jb-story p.jb-story__title { margin: 0 0 0.45em; color: #c98a4f; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
