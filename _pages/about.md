@@ -10,7 +10,7 @@ redirect_from:
 {% include base_path %}
 {% assign author = site.author %}
 {% assign hero_dir = '/images/profile/' | prepend: base_path %}
-{% capture hero_list %}{% for n in (2..4) %}{{ hero_dir }}hero-{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+{% capture hero_list %}{% assign hero_names = 'hero-2,hero-4' | split: ',' %}{% for n in hero_names %}{{ hero_dir }}{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
 
 <div class="jb-header">
   <div class="jb-header__text">
@@ -18,7 +18,7 @@ redirect_from:
 
     <p>I'm an MS Robotics student at <a href="https://www.cmu.edu/">Carnegie Mellon</a>, in <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a>'s lab, where I work on robot learning and physics engines.</p>
 
-    <p>Before that, I spent a few years doing research at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on motion planning with diffusion models, manipulation, and tabletop perception, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://sites.google.com/view/akslab">Arun&nbsp;Kumar&nbsp;Singh</a>, <a href="https://makarandtapaswi.github.io/">Makarand&nbsp;Tapaswi</a>, and <a href="https://petrikvladimir.github.io/">Vladimir&nbsp;Petrik</a>. I did my B.Tech in Computer Science at IIIT-H.</p>
+    <p>Before that, I spent a few years doing research at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on physics engines and RL, motion planning with diffusion models, primarily for robotic manipulation, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://makarandtapaswi.github.io/">Makarand&nbsp;Tapaswi</a>, <a href="https://petrikvladimir.github.io/">Vladimir&nbsp;Petrik</a>, and <a href="https://sites.google.com/view/akslab">Arun&nbsp;Kumar&nbsp;Singh</a>. I did my B.Tech in Computer Science at IIIT-H.</p>
 
     <p class="jb-links">
       <a href="mailto:{{ author.email }}">Email</a> &nbsp;/&nbsp;
@@ -41,27 +41,29 @@ redirect_from:
 </div>
 
 <div class="jb-section">
-  <h2 class="jb-heading">Education &amp; Experience</h2>
-  <div class="jb-affils">
-    <a class="jb-affil" href="https://www.iiit.ac.in/">
-      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/iiith.png" alt="IIIT Hyderabad"></span>
-      <span class="jb-affil__name">IIIT Hyderabad</span>
-      <span class="jb-affil__role">B.Tech (Honors), Computer Science</span>
-      <span class="jb-affil__dates">Aug 2019 – May 2023</span>
-    </a>
-    <a class="jb-affil" href="https://www.cmu.edu/">
-      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/cmu.png" alt="Carnegie Mellon University"></span>
-      <span class="jb-affil__name">Carnegie Mellon University</span>
-      <span class="jb-affil__role">MS in Robotics</span>
-      <span class="jb-affil__dates">Aug 2025 – May 2027</span>
-    </a>
-    <a class="jb-affil" href="https://www.skild.ai/">
-      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/skild.svg" alt="Skild AI"></span>
-      <span class="jb-affil__name">Skild AI</span>
-      <span class="jb-affil__role">Intern</span>
-      <span class="jb-affil__dates">Summer 2026</span>
-    </a>
-  </div>
+  <h2 class="jb-heading">Research Goals</h2>
+  <p>I view robotics as being built on four foundational pillars: physics engines (simulators), robots, learning algorithms, and data. My current research focuses on physics engines and learning algorithms for contact-rich robotic tasks.</p>
+  <p>Specifically, I aim to:</p>
+  <ol class="jb-goals">
+    <li>Design physics engines that maximize throughput and physical fidelity across diverse scenarios, with learning algorithms as their primary beneficiaries.</li>
+    <li>Design learning algorithms that make the most of the capabilities of physics engines and available data.</li>
+    <li>Bridge the gap between simulation and real-world deployment.</li>
+  </ol>
+</div>
+
+<div class="jb-section">
+  <h2 class="jb-heading">News</h2>
+  <ul class="jb-news">
+    <li><span class="jb-news__date">Dec 2026</span><span>Released <a href="https://www.skild.ai/blogs/loops-of-steel">Loops of Steel</a>: closed-loop linkages in <a href="https://github.com/skild-ai/steel">Steel</a> 0.4.0, simulated accurately at GPU scale.</span></li>
+    <li><span class="jb-news__date">Jun 2026</span><span>Joined <a href="https://www.skild.ai/">Skild AI</a> as an intern, co-developing the <a href="https://www.skild.ai/blogs/steel">Steel</a> physics engine with NVIDIA.</span></li>
+    <li><span class="jb-news__date">Aug 2025</span><span>Started my MS in Robotics at <a href="https://www.cmu.edu/">CMU</a>, working with <a href="https://www.cs.cmu.edu/~dpathak/">Deepak Pathak</a> on physics engines and sim2real.</span></li>
+    <li><span class="jb-news__date">Aug 2025</span><span><a href="https://guided-polynomial-diffusion.github.io/">GPD</a> published at IEEE CASE 2025.</span></li>
+    <li><span class="jb-news__date">Jun 2024</span><span>Started reviewing for IROS 2024, CoRL 2024, IROS 2025, CASE 2025 and ICRA 2026.</span></li>
+    <li><span class="jb-news__date">May 2024</span><span><a href="https://ensemble-of-costs-diffusion.github.io/">EDMP</a> published at IEEE ICRA 2024, with oral presentations at the CoRL 2023 PRL and ICRA 2024 Cooking Robotics workshops.</span></li>
+    <li><span class="jb-news__date">Aug 2023</span><span>Disentangling Planning and Control for Non-prehensile Tabletop Manipulation published at IEEE CASE 2023.</span></li>
+    <li><span class="jb-news__date">May 2023</span><span>Graduated from IIIT Hyderabad with a B.Tech (Honors in Robotics), and received the <span class="jb-award">Dean's Research List</span> award.</span></li>
+    <li><span class="jb-news__date">May 2022</span><span>Our team won <span class="jb-award">3rd place in OCRTOC 2022</span>, the robotics challenge at IEEE ICRA 2022, and USD 1,000 in prize money.</span></li>
+  </ul>
 </div>
 
 <div class="jb-section">
@@ -91,16 +93,39 @@ redirect_from:
 
 <div class="jb-section">
   <h2 class="jb-heading">Research</h2>
-  <p>I view robotics as being built on four foundational pillars: physics engines (simulators), robots, learning algorithms, and data. My current research focuses on physics engines and learning algorithms for contact-rich robotic tasks.</p>
-  <p>Specifically, I aim to:</p>
-  <ol class="jb-goals">
-    <li>Design physics engines that maximize throughput and physical fidelity across diverse scenarios, with learning algorithms as their primary beneficiaries.</li>
-    <li>Design learning algorithms that make the most of the capabilities of physics engines and available data.</li>
-    <li>Bridge the gap between simulation and real-world deployment.</li>
-  </ol>
 </div>
 
 {% include barron-pubs.html %}
+
+<div class="jb-section">
+  <h2 class="jb-heading">Recent Education &amp; Experience</h2>
+  <div class="jb-affils jb-affils--4">
+    <a class="jb-affil" href="https://www.cmu.edu/">
+      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/cmu.png" alt="Carnegie Mellon University"></span>
+      <span class="jb-affil__name">Carnegie Mellon University</span>
+      <span class="jb-affil__role">MS in Robotics</span>
+      <span class="jb-affil__dates">Aug 2025 – May 2027</span>
+    </a>
+    <a class="jb-affil" href="https://www.skild.ai/">
+      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/skild.svg" alt="Skild AI"></span>
+      <span class="jb-affil__name">Skild AI</span>
+      <span class="jb-affil__role">Intern</span>
+      <span class="jb-affil__dates">Summer 2026</span>
+    </a>
+    <a class="jb-affil" href="https://www.iiit.ac.in/">
+      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/iiith.png" alt="IIIT Hyderabad"></span>
+      <span class="jb-affil__name">IIIT Hyderabad</span>
+      <span class="jb-affil__role">Research Assistant</span>
+      <span class="jb-affil__dates">May 2023 – Sep 2025</span>
+    </a>
+    <a class="jb-affil" href="https://www.iiit.ac.in/">
+      <span class="jb-affil__logo"><img src="{{ base_path }}/images/affiliations/iiith.png" alt="IIIT Hyderabad"></span>
+      <span class="jb-affil__name">IIIT Hyderabad</span>
+      <span class="jb-affil__role">B.Tech (Honors), Computer Science</span>
+      <span class="jb-affil__dates">Aug 2019 – May 2023</span>
+    </a>
+  </div>
+</div>
 
 <div class="jb-section">
   <h2 class="jb-heading">Miscellanea</h2>

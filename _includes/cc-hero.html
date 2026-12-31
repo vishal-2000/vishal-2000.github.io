@@ -3,7 +3,7 @@
 
 <header class="cc-hero">
   {% assign hero_dir = '/images/profile/' | prepend: base_path %}
-  {% capture hero_list %}{% for n in (2..4) %}{{ hero_dir }}hero-{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+  {% capture hero_list %}{% assign hero_names = 'hero-2,hero-4' | split: ',' %}{% for n in hero_names %}{{ hero_dir }}{{ n }}.jpg{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
   <img class="cc-hero__photo" id="hero-photo"
        src="{{ hero_dir }}hero-2.jpg"
        data-photos="{{ hero_list }}"

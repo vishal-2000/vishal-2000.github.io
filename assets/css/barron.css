@@ -48,17 +48,17 @@ p { margin: 0 0 14px; }
   margin: 0 0 18px;
   text-align: center;
   font-size: 32px;
-  font-weight: 400;
+  font-weight: 700;
 }
 
 .jb-links { text-align: center; margin-top: 4px; }
 
 /* Section headings */
-.jb-section { padding: 20px 20px 0; }
+.jb-section { padding: 20px 20px 0; margin-top: 16px; border-top: 1px solid #e3e3e3; }
 .jb-heading {
   margin: 0 0 10px;
   font-size: 22px;
-  font-weight: 400;
+  font-weight: 700;
 }
 
 /* Publication rows */
@@ -81,7 +81,13 @@ p { margin: 0 0 14px; }
 .jb-pub__body p { margin: 8px 0 0; }
 
 .jb-papertitle { font-weight: 700; }
+.jb-pubs__key { margin: 0; padding: 0 20px 6px; color: #333; font-size: 14px; font-weight: 700; text-align: right; }
+.jb-eq { cursor: help; line-height: 0; font-size: 135%; vertical-align: baseline; position: relative; top: 0.2em; }
+.jb-pubs__key .jb-eq { margin-right: 1px; }
+.jb-pubs__keytext { background: #ffe3ec; padding: 3px 8px; border-radius: 3px; }
 .jb-pub__authors strong { font-weight: 700; }
+.jb-pub__workshops { color: #c0392b; }
+.jb-first { background: #ffe3ec; padding: 1px 3px; border-radius: 3px; }
 
 /* Education & experience: logos with a timeline underneath */
 .jb-affils {
@@ -90,6 +96,7 @@ p { margin: 0 0 14px; }
   gap: 16px;
   padding: 8px 0 4px;
 }
+.jb-affils--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .jb-affil {
   display: flex;
   flex-direction: column;
@@ -114,6 +121,12 @@ p { margin: 0 0 14px; }
 .jb-goals { margin: -6px 0 14px; padding-left: 22px; }
 .jb-goals li { margin: 0 0 6px; }
 
+/* News: date column + text */
+.jb-news { list-style: none; margin: 0; padding: 0; }
+.jb-news li { display: flex; gap: 14px; margin: 0 0 7px; }
+.jb-award { color: #1772d0; }
+.jb-news__date { flex: 0 0 68px; font-weight: 700; color: #333; }
+
 /* Small rows for books */
 .jb-list { margin: 0; padding: 0 0 0 18px; }
 .jb-list li { margin: 0 0 6px; }
@@ -129,8 +142,10 @@ p { margin: 0 0 14px; }
   .jb-header__text { flex-basis: auto; }
   .jb-header__photo { width: 60%; }
   .jb-section { padding: 16px 4px 0; }
-  .jb-affils { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .jb-affils, .jb-affils--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
   .jb-pub { flex-direction: column; align-items: flex-start; padding: 16px 4px; gap: 10px; }
   .jb-pub__media, .jb-pub__media img, .jb-pub__media video { width: 100%; max-width: 320px; flex-basis: auto; }
   .jb-footer { padding: 24px 4px 8px; }
+  .jb-pubs__key { padding: 0 4px 4px; text-align: left; }
+  .jb-news li { gap: 10px; }
 }

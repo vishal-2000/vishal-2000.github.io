@@ -1,8 +1,9 @@
 {% include base_path %}
 {% assign pubs_by_date = site.publications | sort: 'date' | reverse %}
 <div class="jb-pubs">
+  <p class="jb-pubs__key"><span class="jb-pubs__keytext"><sup class="jb-eq">*</sup> denotes equal contribution (co-first authors)</span></p>
 {% for post in pubs_by_date %}
-  {% if post.projecturl and post.projecturl != "" %}{% assign title_url = post.projecturl %}{% elsif post.paperurl and post.paperurl != "" %}{% assign title_url = post.paperurl %}{% else %}{% assign title_url = post.url | prepend: base_path %}{% endif %}
+  {% if post.projecturl and post.projecturl != "" %}{% assign title_url = post.projecturl %}{% elsif post.blogurl and post.blogurl != "" %}{% assign title_url = post.blogurl %}{% elsif post.paperurl and post.paperurl != "" %}{% assign title_url = post.paperurl %}{% else %}{% assign title_url = post.url | prepend: base_path %}{% endif %}
   <div class="jb-pub{% if post.highlight %} jb-pub--highlight{% endif %}">
     <div class="jb-pub__media">
     {% if post.teaser and post.teaser != "" %}
@@ -19,17 +20,20 @@
     <div class="jb-pub__body">
       <a href="{{ title_url }}"><span class="jb-papertitle">{{ post.title }}</span></a>
       <br>
-      {% if post.authors %}<span class="jb-pub__authors">{{ post.authors | replace: "Vishal Reddy Mandadi", "<strong>Vishal Reddy Mandadi</strong>" | replace: "Vishal Mandadi", "<strong>Vishal Mandadi</strong>" }}</span>
+      {% if post.authors %}{% assign author_names = post.authors | split: ", " %}{% capture author_html %}{% for a in author_names %}{% if forloop.first or a contains "*" %}<span class="jb-first">{{ a }}</span>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endcapture %}<span class="jb-pub__authors">{{ author_html | replace: "Vishal Reddy Mandadi", "<strong>Vishal Reddy Mandadi</strong>" | replace: "Vishal Mandadi", "<strong>Vishal Mandadi</strong>" | replace: "*", '<sup class="jb-eq" title="Equal contribution">*</sup>' }}</span>
       <br>{% endif %}
       <em>{{ post.venue }}</em>, {{ post.date | date: "%Y" }}
+      {% if post.workshops %}<br><span class="jb-pub__workshops">{{ post.workshops }}</span>{% endif %}
       <br>
       {% assign links = "" | split: "" %}
       {% if post.projecturl and post.projecturl != "" %}{% capture l %}<a href="{{ post.projecturl }}">project page</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+      {% if post.blogurl and post.blogurl != "" %}{% capture l %}<a href="{{ post.blogurl }}">blog</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
       {% if post.paperurl and post.paperurl != "" %}{% capture l %}<a href="{{ post.paperurl }}">paper</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-      {% if post.codeurl and post.codeurl != "" %}{% capture l %}<a href="{{ post.codeurl }}">code</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+      {% if post.codeurl and post.codeurl != "" %}{% capture l %}<a href="{{ post.codeurl }}">code</a>{% if post.codenote %} ({{ post.codenote }}){% endif %}{% endcapture %}{% assign links = links | push: l %}{% endif %}
       {% if post.videourl and post.videourl != "" %}{% capture l %}<a href="{{ post.videourl }}">video</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
       {% if post.news1url and post.news1url != "" %}{% capture l %}<a href="{{ post.news1url }}">news</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
       {% if post.news2url and post.news2url != "" %}{% capture l %}<a href="{{ post.news2url }}">press</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+      {% if post.tweeturl and post.tweeturl != "" %}{% capture l %}<a href="{{ post.tweeturl }}">tweet</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
       {{ links | join: " / " }}
       {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip }}</p>{% endif %}
     </div>
