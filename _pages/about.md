@@ -20,13 +20,6 @@ redirect_from:
 
     <p>Before CMU, I spent two years as a research assistant at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a> on physics engines, RL, and diffusion models, advised by <a href="https://scholar.google.com/citations?user=QDuPGHwAAAAJ">K.&nbsp;Madhava&nbsp;Krishna</a>, <a href="https://makarandtapaswi.github.io/">Makarand&nbsp;Tapaswi</a>, <a href="https://petrikvladimir.github.io/">Vladimir&nbsp;Petrik</a>, and <a href="https://sites.google.com/view/akslab">Arun&nbsp;Kumar&nbsp;Singh</a>. I did my B.Tech in Computer Science, with Honors in Robotics, at IIIT Hyderabad.</p>
 
-    <div class="jb-story">
-      <p class="jb-story__title">How I got here? &nbsp;|&nbsp; What next?</p>
-      <p>I started out developing robot learning algorithms at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a>. To teach a robot to do a wide range of tasks, I needed to simulate how everyday objects behave, right down to how a shirt folds in a robot&rsquo;s hands. That led me to work on physics engines and eventually to help build <a href="https://skild.ai/blogs/steel">Steel</a> at <a href="https://www.skild.ai/">Skild AI</a>, in collaboration with NVIDIA.</p>
-
-      <p>Having spent the last couple of years scaling simulation (with a fair bit of robot learning on the side), I&rsquo;m now bringing the two together to explore how far we can scale intelligence through interaction and deploy it in the real world. Along the way, I&rsquo;ve become increasingly interested in how we train large models. I find that larger models can be remarkably capable at robotics tasks, provided we train them the right way, with the right data. Figuring out what exactly that entails is a work in progress.</p>
-    </div>
-
     <p class="jb-links">
       <a href="mailto:{{ author.email }}">Email</a> &nbsp;/&nbsp;
       <a href="{{ author.googlescholar }}">Scholar</a> &nbsp;/&nbsp;
@@ -45,6 +38,13 @@ redirect_from:
       })();
     </script>
   </div>
+</div>
+
+<div class="jb-story jb-story--full">
+  <p class="jb-story__title">How I got here? &nbsp;|&nbsp; What next?</p>
+  <p>I started out developing robot learning algorithms at <a href="https://www.iiit.ac.in/">IIIT&nbsp;Hyderabad</a>. To teach a robot to do a wide range of tasks, I needed to simulate how everyday objects behave, right down to how a shirt folds in a robot&rsquo;s hands. That led me to work on physics engines and eventually to help build <a href="https://skild.ai/blogs/steel">Steel</a> at <a href="https://www.skild.ai/">Skild AI</a>, in collaboration with NVIDIA.</p>
+
+  <p>Having spent the last couple of years scaling simulation (with a fair bit of robot learning on the side), I&rsquo;m now bringing the two together to explore how far we can scale intelligence through interaction and deploy it in the real world. Along the way, I&rsquo;ve become increasingly interested in how we train large models. I find that larger models can be remarkably capable at robotics tasks, provided we train them the right way, with the right data. Figuring out what exactly that entails is a work in progress.</p>
 </div>
 
 <div class="jb-section">
